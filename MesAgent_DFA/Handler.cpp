@@ -154,7 +154,7 @@ LRESULT CHandler::OnServerReceive(WPARAM wClientIdx, LPARAM lServerPort)
 
 		} else if (strCmd == "CM") {
 			if (strOp == "REQUEST")	Get_CmRequest(strArg[0], strArg[1]);
-			if (strOp == "END")		Get_CmEnd(strArg[0], strArg[1], strArg[2], strArg[3], strArg[4], strArg[5], strArg[6], strArg[7], strArg[8]);
+			if (strOp == "END")		Get_CmEnd(strArg[0], strArg[1], strArg[2], strArg[3], strArg[4], strArg[5], strArg[6], strArg[7], strArg[8], strArg[9]);
 
 		} else if (strCmd == "RECIPE") {
 			if (strOp == "REQUEST")	Get_RecipeList(strRecv);
@@ -244,9 +244,10 @@ void CHandler::Get_LotAbort(CString sLotId)
 	g_objHost.Set_S6F11_LotAbort(sLotId);
 }
 
-void CHandler::Get_CmEnd(CString sLotId, CString sCmId, CString sResult, CString sNgCode, CString sFmMZID, CString sFmCarID, CString sFmPocket, CString sToCarID, CString sToPocket)
+
+void CHandler::Get_CmEnd(CString sLotId, CString sCmId, CString sResult, CString sNgCode, CString sFmMZID, CString sFmCarID, CString sFmPocket, CString sToCarID, CString sToPocket, CString sROSResult)
 {
-	g_objHost.Set_S6F11_CmEnd(sLotId, sCmId, sResult, sNgCode, sFmMZID, sFmCarID, sFmPocket, sToCarID, sToPocket);
+	g_objHost.Set_S6F11_CmEnd(sLotId, sCmId, sResult, sNgCode, sFmMZID, sFmCarID, sFmPocket, sToCarID, sToPocket, sROSResult);
 }
 
 void CHandler::Get_IdleReport(CString sOperId, CString sSTime, CString sETime, CString sCode)

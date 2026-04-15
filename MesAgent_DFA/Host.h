@@ -99,7 +99,7 @@ public:
 	void Set_S6F11_LotEnd(CString sLotId, CString sMZId, CString sTrayId, CString sRecipeId, int nHCount, int nOk, int nNg);
 	void Set_S6F11_LotAbort(CString sLotId);				
 	void Set_S6F11_CmRequest(CString sLotId, CString sCmId);	// Module=CM 전공정 DATA 요청
-	void Set_S6F11_CmEnd(CString sLotId, CString strCmId, CString strResult, CString strNgCode, CString sFmMZ, CString sFmTray, CString sCmNo, CString sToTray, CString sOut);
+	void Set_S6F11_CmEnd(CString sLotId, CString strCmId, CString strResult, CString strNgCode, CString sFmMZ, CString sFmTray, CString sCmNo, CString sToTray, CString sOut, CString sROSResult);
 	void Set_S6F11_Terminal();
 	void Set_S6F11_MGZIDReport(CString sType, CString sMGZId);
 	void Set_S6F11_MGZIDRemove(CString sType, CString sMGZId, CString sRecipeId);

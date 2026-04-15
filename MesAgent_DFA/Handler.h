@@ -36,7 +36,7 @@ private:
 	void Get_LotEnd(CString sLotId, CString sMZId, CString sTrayId, CString sRecipe, CString sHCount, CString sOk, CString sNg);
 	void Get_LotAbort(CString sLotId);
 	void Get_CmRequest(CString sLotId, CString sCmId);
-	void Get_CmEnd(CString sLotId, CString sCmId, CString sResult, CString sNgCode, CString sFmMZID, CString sFmCarID, CString sFmPocket, CString sToCarID, CString sToPocket);
+	void Get_CmEnd(CString sLotId, CString sCmId, CString sResult, CString sNgCode, CString sFmMZID, CString sFmCarID, CString sFmPocket, CString sToCarID, CString sToPocket, CString sROSResult);
 	void Get_IdleReport(CString sOperId,/* CString sCount, */CString sSTime, CString sETime, CString sCode);
 	void Get_RecipeList(CString sRecipeData);
 	void Get_TerminalOK();

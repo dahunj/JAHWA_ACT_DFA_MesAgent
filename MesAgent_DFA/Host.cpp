@@ -772,7 +772,7 @@ void CHost::Set_S6F11_CmRequest(CString sLotId, CString sCmId)
 	Send_Command(strSend, FALSE, "S6F11", "20403");
 }
 
-void CHost::Set_S6F11_CmEnd(CString sLotId, CString strCmId, CString strResult, CString strNgCode, CString sFmMZ, CString sFmTray, CString sCmNo, CString sToTray, CString sOut)
+void CHost::Set_S6F11_CmEnd(CString sLotId, CString strCmId, CString strResult, CString strNgCode, CString sFmMZ, CString sFmTray, CString sCmNo, CString sToTray, CString sOut, CString sROSResult)
 {
 	int nPocket[40] = {37, 38, 39, 40, 33, 34, 35, 36, 29, 30,
 					   31, 32, 25, 26, 27, 28, 21, 22, 23, 24,
@@ -821,6 +821,9 @@ void CHost::Set_S6F11_CmEnd(CString sLotId, CString strCmId, CString strResult, 
 	strSend += "      <DV NAME=\"NGPOCKETID\" VALUE=\"" + sNGOut + "\" />" + CRLF;
 	strSend += "      <DV NAME=\"OPERATORMODE\" VALUE=\"N\" />" + CRLF;
 	strSend += "      <DV NAME=\"OPERATORID\" VALUE=\"" + gData.sOperId + "\" />" + CRLF;
+	strSend += "      <DV NAME=\"PROCESSDATAQTY\" VALUE=\"1\" />" + CRLF;
+	strSend += "      <DV NAME=\"NAMEAPD1\" VALUE=\"ROS_JUDGE\" />" + CRLF;
+	strSend += "      <DV NAME=\"VALUEAPD1\" VALUE=\"" + sROSResult + "\" />" + CRLF;
 	strSend += "    </DVLIST>" + CRLF;
 	strSend += "  </ITEM>" + CRLF;
 	strSend += "</EIF>";
